@@ -13,7 +13,7 @@ Lift coefficient (CL) and drag coefficient (CD) are plotted against the angle of
 
 For a thin airfoil in inviscid, incompressible flow:
 
-$$C_L = 2\pi\,(\alpha - \alpha_{L0}), \qquad C_D = 0$$
+$$C_L = 2\pi(\alpha - \alpha_{L0}), \qquad C_D = 0$$
 
 - $\alpha$ is the angle of attack and $\alpha_{L0}$ the zero-lift angle, both in radians.
 - $\alpha_{L0}$ is zero only for a symmetric airfoil. The NACA 2412 is cambered, and its camber line gives a zero-lift angle of about −2.08°.
